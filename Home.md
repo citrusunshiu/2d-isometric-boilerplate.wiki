@@ -1,6 +1,6 @@
 Welcome to the 2d-isometric-boilerplate wiki!
 
-(useful links)
+# (useful links)
 
 (yugu library documentation)
 
@@ -9,12 +9,6 @@ Welcome to the 2d-isometric-boilerplate wiki!
 (yugueditor repo link)
 
 (gfw server repo link)
-
-
-
-
-(toc)
-
-(intro/overview)
-
-(setup)
+# (toc)
+* (intro/overview)
+* (setup)
