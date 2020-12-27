@@ -4,6 +4,8 @@ Welcome to the 2d-isometric-boilerplate wiki!
 
 (yugu library documentation)
 
+(json asset structure reference)
+
 (yugulib repo link)
 
 (yugueditor repo link)
@@ -11,4 +13,10 @@ Welcome to the 2d-isometric-boilerplate wiki!
 (gfw server repo link)
 # (toc)
 * (intro/overview)
-* (setup)
+  * (setup)
+* (asset creation)
+  * (units)
+* (missing features & ddocs)
+  * (yugulib missing)
+  * (gfw missing)
+  * (editor missing)
