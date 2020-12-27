@@ -1,5 +1,7 @@
 Welcome to the 2d-isometric-boilerplate wiki!
 
+**Please note that this project, along with the wiki, is still being developed and is a work in progress.** Certain features are not fully implemented.
+
 # (useful links)
 
 (yugu library documentation)
