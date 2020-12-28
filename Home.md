@@ -37,6 +37,7 @@ Welcome to the 2d-isometric-boilerplate wiki!
 * (refs)
   * (json asset structure ref)
 * (missing features & ddocs)
+  * <https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages>
   * (yugulib missing)
   * (gfw missing)
   * (editor missing)
