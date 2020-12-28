@@ -2,18 +2,19 @@ Welcome to the 2d-isometric-boilerplate wiki!
 
 **Please note that this project, along with the wiki, is a work in progress.** Certain features are not fully implemented; the full list of currently planned features can be found at [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents).
 
-# (useful links)
+# Useful Links
 
 (yugu library documentation)
 
 [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
 
-(yugulib repo link)
+[Yugu Library Repository](https://github.com/citrusunshiu/yugu-library)
 
-(yugueditor repo link)
+[Yugu Editor Repository](https://github.com/citrusunshiu/yugu-editor)
 
-(gfw server repo link)
-# (toc)
+[GFW Server Repository](https://github.com/citrusunshiu/gfw-server)
+
+# Table of Contents
 * (intro/overview)
   * (setup)
 * (asset creation)
