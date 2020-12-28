@@ -4,5 +4,5 @@
 # Instance
 # Cutscene
 # Animation Script
-# Hit Effect
+# Visual Effect
 # Item
