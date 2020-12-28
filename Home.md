@@ -34,8 +34,8 @@ Welcome to the 2d-isometric-boilerplate wiki!
 * (user inputs)
 * (project settings)
 * (save/load w/ player save data)
-* (refs)
-  * (json asset structure ref)
+* Quick References
+  * [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
 * [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
   * [2D Isometric Boilerplate Wiki: Missing Pages](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages)
   * [Yugu Library: Scope, Remaining Features, Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Library:-Scope,-Remaining-Features,-Design)
