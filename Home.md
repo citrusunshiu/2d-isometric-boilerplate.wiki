@@ -36,8 +36,8 @@ Welcome to the 2d-isometric-boilerplate wiki!
 * (save/load w/ player save data)
 * (refs)
   * (json asset structure ref)
-* (missing features & ddocs)
-  * <https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages>
-  * (yugulib missing)
-  * (gfw missing)
-  * (editor missing)
+* [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
+  * [2D Isometric Boilerplate Wiki: Missing Pages](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages)
+  * [Yugu Library: Scope, Remaining Features, Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Library:-Scope,-Remaining-Features,-Design)
+  * [GFW Server: Scope, Remaining Features, Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/GFW-Server:-Scope,-Remaining-Features,-Design)
+  * [Yugu Editor: Scope, Remaining Features, Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Editor:-Scope,-Remaining-Features,-Design)
