@@ -6,7 +6,7 @@ Welcome to the 2d-isometric-boilerplate wiki!
 
 (yugu library documentation)
 
-[JSON Asset Structure Reference](JSON Structure Reference)
+[JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
 
 (yugulib repo link)
 
