@@ -1,6 +1,6 @@
 Welcome to the 2d-isometric-boilerplate wiki!
 
-**Please note that this project, along with the wiki, is a work in progress.** Certain features are not fully implemented; the full list of currently planned features can be found at [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents).
+**Please note that this project, along with the wiki, is a work in progress.** Certain features are not fully implemented; the full list of currently planned features and missing wiki pages can be found at [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents).
 
 # Useful Links
 
