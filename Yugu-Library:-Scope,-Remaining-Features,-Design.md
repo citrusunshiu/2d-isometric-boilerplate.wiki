@@ -12,11 +12,19 @@
 # Test Cases
 ## UnitDetector.cs
 ### public void SpawnOverworldObject(OverworldObject overworldObject, Vector3Int position)
-#### SpawnUnitPasses
+#### Spawn Unit Passes
+Tests that Unit objects spawn correctly.
+
 **Given:** ?
+
+**Procedure:** ?
 
 **Expected:** ?
 
 ... details ...
 
 ### public void RemoveOverworldObject(OverworldObject overworldObject)
+#### Remove Unit Passes
+Tests that Unit objects are removed properly.
+
+### public void AddIndicatorTiles(List<Vector3Int> tilesToMark, TileIndicatorTypes indicatorType)
