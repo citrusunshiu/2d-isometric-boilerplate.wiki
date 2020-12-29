@@ -39,5 +39,5 @@ Welcome to the 2D Isometric Boilerplate wiki!
 * [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
   * [2D Isometric Boilerplate Wiki: Missing Pages](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages)
   * [Yugu Library: Remaining Features & Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Library:-Remaining-Features-&-Design)
-  * [GFW Server: Remaining Features & Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/GFW-Server:-Remaining-Features-&-Design)
-  * [Yugu Editor: Remaining Features & Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Editor:-Remaining-Features-&-Design)
+  * [GFW Server: Remaining Features & Design (WIP)](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/GFW-Server:-Remaining-Features-&-Design)
+  * [Yugu Editor: Remaining Features & Design (WIP)](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Editor:-Remaining-Features-&-Design)
