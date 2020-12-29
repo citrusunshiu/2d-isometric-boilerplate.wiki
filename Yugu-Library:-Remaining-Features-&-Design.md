@@ -27,4 +27,9 @@ Tests that Unit objects spawn correctly.
 #### Remove Unit Passes
 Tests that Unit objects are removed properly.
 
-### public void AddIndicatorTiles(List<Vector3Int> tilesToMark, TileIndicatorTypes indicatorType)
+### public void AddIndicatorTiles(List\<Vector3Int\> tilesToMark, TileIndicatorTypes indicatorType)
+### public void RemoveIndicatorTiles(TileIndicatorTypes indicatorType)
+### public void WipeIndicatorTiles()
+### public void SetAutomaticAIActivity(bool automaticAIActivity)
+### public void AssignAndExecuteUnitAIs()
+### public void LoadNewInstance(Instance instance, Vector3Int spawnPosition, OverworldObject playerUnit)
