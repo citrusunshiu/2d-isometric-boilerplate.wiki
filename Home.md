@@ -2,6 +2,16 @@ Welcome to the 2D Isometric Boilerplate wiki!
 
 **Please note that this project, along with the wiki, is a work in progress.** Certain features are not fully implemented; the full list of currently planned features and missing wiki pages can be found at [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents).
 
+There are 3 main parts of this project:
+
+**Yugu Library** contains the code for creating the client-side application.
+
+**Yugu Editor** is an Electron application for creating, editing and managing the JSON files and related assets used by a Yugu Library project.
+
+**GFW Server** is a .NET Core server-side application that client-side applications can connect to, allowing for multiplayer and persistent game worlds.
+
+The 2D Isometric Boilerplate wiki will instruct users on how to use and connect various features in common use cases.
+
 # Useful Links
 
 (yugu library documentation)
