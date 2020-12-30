@@ -27,7 +27,7 @@ The 2D Isometric Boilerplate wiki will instruct users on how to use and connect 
 # Table of Contents
 * (intro/overview)
   * (setup)
-* (asset creation)
+* (asset creation; json files, yugu editor (that isnt ready yet, so need to edit the jsons manually for now))
   * (units)
     * (overworldactions)
     * (unitai)
@@ -44,6 +44,7 @@ The 2D Isometric Boilerplate wiki will instruct users on how to use and connect 
 * (user inputs)
 * (project settings)
 * (save/load w/ player save data)
+* (networking, multiplayer)
 * Quick References
   * [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
 * [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
