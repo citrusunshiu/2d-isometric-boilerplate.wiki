@@ -32,6 +32,7 @@
 * Bgm;
 * Flowing bgm changes (idle>battle sync)
 * Dynamic UI rendering (?)
+* unitsetups
 
 # Test Cases
 ## UnitDetector.cs
