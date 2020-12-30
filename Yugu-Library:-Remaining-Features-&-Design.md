@@ -7,6 +7,9 @@
 * unit spawners (+ proper respawning)
 * string formatting parsing
 * aggro radius (attached to units; increase, decrease)
+* screen tint (atmosphere)
+* ground shadows, light rays?
+* unit progression points
 
 
 # Test Cases
