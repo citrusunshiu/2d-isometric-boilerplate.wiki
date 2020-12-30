@@ -36,6 +36,7 @@
 * sprite mirroring for specific directions
 * using proper front/back sprites for specific directions
 * movement of units bigger than 1x1 (and not necessarily square)
+* loading data from server packets (updating unit ais, unit locations, chat, ...)
 
 # Known Issues
 * UtilityFunctions.SetSpriteDefaultPosition() not properly accounting for Z-axis height, causing visual desync
