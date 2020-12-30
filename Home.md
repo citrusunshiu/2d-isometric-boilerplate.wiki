@@ -27,6 +27,7 @@ The 2D Isometric Boilerplate wiki will instruct users on how to use and connect 
 # Table of Contents
 * (intro/overview)
   * (setup)
+  * (showcase projects)
 * (asset creation; json files, yugu editor (that isnt ready yet, so need to edit the jsons manually for now))
   * (units)
     * (overworldactions)
