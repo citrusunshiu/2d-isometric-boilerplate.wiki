@@ -33,6 +33,9 @@
 * Flowing bgm changes (idle>battle sync)
 * Dynamic UI rendering (?)
 * unitsetups
+* sprite mirroring for specific directions
+* using proper front/back sprites for specific directions
+* movement of units bigger than 1x1 (and not necessarily square)
 
 # Known Issues
 * UtilityFunctions.SetSpriteDefaultPosition() not properly accounting for Z-axis height, causing visual desync
@@ -62,3 +65,5 @@ Tests that Unit objects are removed properly.
 ### public void SetAutomaticAIActivity(bool automaticAIActivity)
 ### public void AssignAndExecuteUnitAIs()
 ### public void LoadNewInstance(Instance instance, Vector3Int spawnPosition, OverworldObject playerUnit)
+### public void AddUnitSpawner(UnitSpawner unitSpawner)
+### public bool Move(OverworldObject overworldObject, int x, int y, int z)
