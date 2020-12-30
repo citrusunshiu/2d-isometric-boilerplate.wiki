@@ -34,6 +34,10 @@
 * Dynamic UI rendering (?)
 * unitsetups
 
+# Known Issues
+* UtilityFunctions.SetSpriteDefaultPosition() not properly accounting for Z-axis height, causing visual desync
+* Player-controlled unit's position becomes visually desynced upon instance swapping
+
 # Test Cases
 ## UnitDetector.cs
 ### public void SpawnOverworldObject(OverworldObject overworldObject, Vector3Int position)
