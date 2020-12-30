@@ -10,7 +10,28 @@
 * screen tint (atmosphere)
 * ground shadows, light rays?
 * unit progression points
-
+* Playcutscene Default cutscene UI
+* Cc resistance bar 
+* Pathfinding w/ z axis consideration, tile priority
+* Encounter default flow
+* Interaction visual
+* Unit status visual
+* Skill cancelling (keeping track of active skill; if certain type/specific skill, can break the anim?)
+* Timer ticks (encounter vs realtime)
+* Hookfunc listening
+* Hookfunc check locations
+* Type2, type3 targeting implementation
+* Non committal movement
+* Automatic/manual movement
+* (Manual double back)
+* (Swapping to automatic wipes the manual movement path)
+* Buttons of hold to keep canturn/isstationary on, rather than toggle
+* Suction effect (perhaps requires redesign of position swapping? WILLC)
+* Moving around sht for project config (provinces/areas/...)
+* Animationscript sounds;
+* Bgm;
+* Flowing bgm changes (idle>battle sync)
+* Dynamic UI rendering (?)
 
 # Test Cases
 ## UnitDetector.cs
