@@ -48,6 +48,7 @@ The 2D Isometric Boilerplate wiki will instruct users on how to use and connect 
 * (networking, multiplayer)
 * Quick References
   * [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
+  * (networking packet reference)
 * [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
   * [2D Isometric Boilerplate Wiki: Missing Pages](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages)
   * [Yugu Library: Remaining Features & Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Library:-Remaining-Features-&-Design)
