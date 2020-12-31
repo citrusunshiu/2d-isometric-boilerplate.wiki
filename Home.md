@@ -14,7 +14,7 @@ The 2D Isometric Boilerplate wiki will instruct users on how to use and connect 
 
 # Useful Links
 
-[Yugu Library Documentation](https://citrusunshiu.github.io/2d-isometric-boilerplate/)
+[Yugu Library Documentation](https://citrusunshiu.github.io/2d-isometric-boilerplate/api/YuguLibrary.html)
 
 [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
 
