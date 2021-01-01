@@ -38,6 +38,8 @@
 * movement of units bigger than 1x1 (and not necessarily square)
 * loading data from server packets (updating unit ais, unit locations, chat, ...)
 
+## Interaction Functions
+
 # Known Issues
 * UtilityFunctions.SetSpriteDefaultPosition() not properly accounting for Z-axis height, causing visual desync
 * Player-controlled unit's position becomes visually desynced upon instance swapping
