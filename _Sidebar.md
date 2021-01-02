@@ -1,4 +1,5 @@
 # Table of Contents
+## Usage
 * (intro/overview)
   * (setup)
   * (showcase projects)
@@ -21,10 +22,10 @@
 * (project settings)
 * (save/load w/ player save data)
 * (networking, multiplayer)
-* Quick References
-  * [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
-  * (networking packet reference)
-* [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
+## Quick References
+* [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
+* (networking packet reference)
+## [Scope, Missing Features & Design Documents](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Scope,-Missing-Features-&-Design-Documents)
   * [2D Isometric Boilerplate Wiki: Missing Pages](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/2D-Isometric-Boilerplate-Wiki:-Missing-Pages)
   * [Yugu Library: Remaining Features & Design](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/Yugu-Library:-Remaining-Features-&-Design)
   * [GFW Server: Remaining Features & Design (WIP)](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/GFW-Server:-Remaining-Features-&-Design)
