@@ -1,5 +1,5 @@
 ...
 
+asset creation; json files, yugu editor (that isnt ready yet, so need to edit the jsons manually for now)
 load the json files into usable classes w/ jsonparser classes
-
 ...
