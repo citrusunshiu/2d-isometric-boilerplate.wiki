@@ -1,4 +1,9 @@
-# Table of Contents
+* [Home](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki)
+* [Yugu Library Documentation](https://citrusunshiu.github.io/2d-isometric-boilerplate/api/YuguLibrary.html)
+* [JSON Asset Structure Reference](https://github.com/citrusunshiu/2d-isometric-boilerplate/wiki/JSON-Structure-Reference)
+* [Yugu Library Repository](https://github.com/citrusunshiu/yugu-library)
+* [Yugu Editor Repository](https://github.com/citrusunshiu/yugu-editor)
+* [GFW Server Repository](https://github.com/citrusunshiu/gfw-server)
 ## Usage
 * (intro/overview)
   * (setup)
