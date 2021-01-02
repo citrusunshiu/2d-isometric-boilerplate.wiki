@@ -37,6 +37,7 @@
 * using proper front/back sprites for specific directions
 * movement of units bigger than 1x1 (and not necessarily square)
 * loading data from server packets (updating unit ais, unit locations, chat, ...)
+* clean instance transition
 
 ## Interaction Functions
 
