@@ -1,3 +1,4 @@
+# Table of Contents
 * (intro/overview)
   * (setup)
   * (showcase projects)
