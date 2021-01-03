@@ -9,6 +9,7 @@
 * aggro radius (attached to units; increase, decrease)
 * screen tint (atmosphere)
 * ground shadows, light rays?
+* ground reflections
 * unit progression points
 * Playcutscene Default cutscene UI
 * Cc resistance bar 
