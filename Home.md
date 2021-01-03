@@ -6,6 +6,7 @@ There are 3 main parts of this project:
 
 **Yugu Library** contains the code for creating the client-side application.
 
+### **Coming Soon**
 **Yugu Editor** is an Electron application for creating, editing and managing the JSON files and related assets used by a Yugu Library project.
 
 **GFW Server** is a .NET Core server-side application that client-side applications can connect to, allowing for multiplayer and persistent game worlds.
